@@ -1,0 +1,4 @@
+/* KaninDex 색: 기존 사이트 앰버 #d7a14a(다크), 아이콘의 노을빛·군복 올리브·모래색.
+   대비: #8a5a12 on #fff 5.91:1, #fff on #8a5a12 5.91:1 · 다크 #d7a14a on #141618 7.85:1, #1a130b on #d7a14a 7.96:1 */
+:root{--accent:#8a5a12;--on-accent:#ffffff;--wash-1:#e8b866;--wash-2:#8c9658;--wash-3:#d08a55}
+@media (prefers-color-scheme:dark){:root{--accent:#d7a14a;--on-accent:#1a130b;--wash-1:#c9923d;--wash-2:#6f7a42;--wash-3:#b06a3a}}
